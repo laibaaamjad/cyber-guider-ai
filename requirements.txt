@@ -1,0 +1,13 @@
+gradio
+google-generativeai
+python-whois
+requests
+beautifulsoup4
+Pillow
+fastapi
+uvicorn
+python-multipart
+cachetools
+sqlalchemy
+groq
+fpdf2
